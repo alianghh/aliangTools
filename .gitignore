@@ -1,0 +1,17 @@
+/*
+!/.gitignore
+!/README.md
+!/dist/
+/dist/*
+!/dist/aliangTools.exe
+!/源码/
+/源码/预览/
+/源码/脚本/
+*.py
+**/script.json
+/自动脚本/
+*.log
+*.ini
+*.zip
+.env*
+__pycache__/
